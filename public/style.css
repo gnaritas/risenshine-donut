@@ -77,7 +77,7 @@ form.contact button:hover{background:#d24d7c}
 /* footer */
 .footline{background:var(--ink);color:var(--cream);margin-top:40px;padding:26px 0;font-size:.9rem}
 .footline .wrap{display:grid;gap:8px}
-.footline a{color:var(--cream)}
+.footline a{color:var(--cream);white-space:nowrap}
 .footline .small{opacity:.75;font-size:.8rem}
 
 @media (max-width:600px){
