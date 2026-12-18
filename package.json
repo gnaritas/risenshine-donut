@@ -1,0 +1,8 @@
+{
+  "name": "risenshine-donut-site",
+  "version": "1.0.0",
+  "description": "Rise N Shine Donut — Enfield, CT (t_1276e763) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
