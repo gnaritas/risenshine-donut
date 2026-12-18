@@ -1,0 +1,87 @@
+/* Rise N Shine Donut — Enfield CT — lane build t_1276e763 (custom, no builder runtime) */
+:root{
+  --cream:#fdf6ec; --ink:#2e2419; --pink:#e45d8c; --pinksoft:#fbe3ec;
+  --sun:#f7b32b; --brown:#5b4632; --line:#e8dcc8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:var(--pink);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.topbar{background:var(--ink);color:var(--cream);padding:10px 0}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+.brand .shine{color:var(--sun)}
+.topbar a.tel{color:var(--cream);font-weight:700;white-space:nowrap}
+
+/* nav */
+nav.main{background:var(--cream);border-bottom:1px solid var(--line)}
+nav.main .wrap{display:flex;gap:18px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+nav.main a{color:var(--brown);font-weight:600;font-size:.95rem}
+nav.main a[aria-current="page"]{color:var(--pink)}
+
+/* hero */
+.hero{padding:34px 0 10px}
+.hero h1{font-size:2rem;line-height:1.15;margin-bottom:10px}
+.hero h1 .pink{color:var(--pink)}
+.hero p.lede{font-size:1.1rem;max-width:60ch}
+.heroimg{border-radius:14px;overflow:hidden;margin:18px 0;box-shadow:0 8px 24px rgba(46,36,25,.18)}
+.heroimg img{width:100%;height:auto}
+
+/* opening banner */
+.openbanner{background:var(--pinksoft);border:1px solid #f3c3d4;border-radius:12px;padding:14px 16px;margin:16px 0;font-weight:600}
+.openbanner strong{color:var(--pink)}
+
+/* sections */
+section{padding:30px 0}
+section h2{font-size:1.5rem;margin-bottom:14px}
+section h2 .dot{color:var(--sun)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p{font-size:.95rem;color:var(--brown)}
+.card .tag{display:inline-block;background:var(--pinksoft);color:var(--pink);border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:700;margin-bottom:8px}
+
+/* hours */
+.hours{background:var(--ink);color:var(--cream);border-radius:14px;padding:22px;display:grid;gap:6px}
+.hours .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hours .day{font-weight:600}
+.hours .note{font-size:.85rem;opacity:.8;margin-top:8px}
+
+/* photo strip */
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.strip figure{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.strip figcaption{font-size:.8rem;color:var(--brown);padding:6px 10px;background:#fff}
+
+/* map */
+.mapframe{border:0;width:100%;height:340px;border-radius:12px;filter:saturate(.9)}
+
+/* form */
+form.contact{display:grid;gap:12px;max-width:520px}
+form.contact label{font-weight:600;font-size:.9rem}
+form.contact input,form.contact textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+form.contact button{background:var(--pink);color:#fff;border:0;border-radius:8px;padding:12px 18px;font-weight:700;font-size:1rem;cursor:pointer;justify-self:start}
+form.contact button:hover{background:#d24d7c}
+
+/* CTA buttons */
+.btn{display:inline-block;background:var(--pink);color:#fff;border-radius:8px;padding:10px 16px;font-weight:700}
+.btn:hover{text-decoration:none;background:#d24d7c}
+.btn.alt{background:var(--sun);color:var(--ink)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+
+/* footer */
+.footline{background:var(--ink);color:var(--cream);margin-top:40px;padding:26px 0;font-size:.9rem}
+.footline .wrap{display:grid;gap:8px}
+.footline a{color:var(--cream)}
+.footline .small{opacity:.75;font-size:.8rem}
+
+@media (max-width:600px){
+  .hero h1{font-size:1.5rem}
+  .hours .row{font-size:.95rem}
+}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:var(--pink);color:#fff;padding:8px 14px;z-index:9;border-radius:8px}

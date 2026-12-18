@@ -1,0 +1,46 @@
+{
+ "slug": "risenshine-donut",
+ "biz": "Rise N Shine Donut",
+ "detail_name": "Rise N Shine Donut",
+ "matched_name": "Rise N Shine Donut",
+ "matched_addr": "920 Enfield St, Enfield, CT 06082",
+ "fid": "0x89e6e5495bc74855:0xdaa07b7afae1ef8c",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-18T13:08:37-0800",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFwQYLJnMu4ATt6qCYjEfLLPhn2tX4JBLYnFwCE-PnoCGlEQar6pUX4flz3zTARHHO4RaGWStsgPPZWCxJUPh6YeJV28yMldwbC_CunTfRe6lYvVIxHMz_GMup88ikefrpM0naMgTx4kzS=w900-h675-p-k-no",
+   "bytes": 204413,
+   "w": 900,
+   "h": 675,
+   "sha256": "64ca9488be8f2225"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgteX9xrmyNskWMFcXCpo8lmhA1hJ7-f_Ay4naNWvnxp9kL1jNg8ef7oUz9EIVJj8e-mr2q3H4xH-CknuV2oArHgGErksEKx0TUCusqX98sB60LDqN9kVnK6fUbecrNfWeDO0GXwwPb1u4=w900-h675-p-k-no",
+   "bytes": 72916,
+   "w": 900,
+   "h": 675,
+   "sha256": "6a7d618959150a90"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjx_Uthpd-XY5O0aMEWcnNxQzC5UI5CaBOgdf6IhHB71nfAByeZjZgHt_bBDznTYB0zKa8xQ2L28rCJV3wAGPHb5tQcn_rMnfaiYVD5xD3-BrCRY4aguiNBkFPg5c5kg2WJUESZkYN8RhQZ=w900-h675-p-k-no",
+   "bytes": 189371,
+   "w": 900,
+   "h": 675,
+   "sha256": "c775f4a5c78197ef"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUkzd55CZX0Efg41yFtIfeQlgXZg1t-UJ4hYBpXQNzXEw_HwfgeduoGlaftAiR2Zu35Cys6J2rXU6L1AvA7Q-jJHrapSwoFK_8zmkJ37F4kpl4jZ3wCFV1Q-Otpclntw01Y9STzS3sYbTf=w900-h675-p-k-no",
+   "bytes": 77419,
+   "w": 900,
+   "h": 675,
+   "sha256": "6b44a7b2f4500a43"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

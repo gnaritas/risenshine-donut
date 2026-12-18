@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://risenshine-donut-demo.up.railway.app/sitemap.xml
